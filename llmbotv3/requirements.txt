@@ -1,0 +1,6 @@
+pip install pymupdf
+pip install sentence-transformers
+pip install chromadb
+pip install langchain
+pip install ollama-client
+pip install regex
