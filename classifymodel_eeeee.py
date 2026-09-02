@@ -24,7 +24,7 @@ model_input_df = get_combined_model_input(config.USER_ID)
 
 import numpy as np
 
-file_path = r"C:\Users\준서\Desktop\Jun\3-2\종설\챗봇 서비스\국토안전관리원_건설안전사고사례_20240630.csv"
+file_path = config.ACCIDENT_CSV
 
 df = pd.read_csv(file_path,encoding='cp949')
 target_columns = [

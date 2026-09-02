@@ -12,7 +12,7 @@ from collections import deque
 import ollama
 
 # === PDF 로드 ===
-file_path = r"C:\Users\준서\Desktop\Jun\3-2\종설\챗봇 서비스\구현\코드\llmbot\건설업 사고사망 핵심위험요인 평가표.pdf"
+file_path = os.getenv("RAG_SOURCE_PDF", "llmbot/건설업 사고사망 핵심위험요인 평가표.pdf")
 model = "exaone3.5:2.4b"
 chroma_path = "./chroma_db"
 collection_name = "rag_collection"

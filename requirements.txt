@@ -1,0 +1,16 @@
+pandas
+numpy
+openpyxl
+scikit-learn
+imbalanced-learn
+xgboost
+catboost
+joblib
+requests
+python-dotenv
+python-telegram-bot
+chromadb
+sentence-transformers
+langchain-text-splitters
+PyMuPDF
+ollama

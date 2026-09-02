@@ -30,7 +30,7 @@ def get_weather_summary():
 
     # 환경변수 불러오기
     city = os.getenv("PROJECT_LOCATION", "Seoul,KR")  # 기본값 서울
-    apikey = os.getenv("WEATHER_API_KEY","6f4f73ebe64236c5d99a28bab9129341")
+    apikey = os.getenv("WEATHER_API_KEY")
     lang = "kr"
 
     # API 요청 URL
@@ -83,7 +83,8 @@ apikey = os.getenv("WEATHER_API_KEY")
 lang = "kr"
 
 city = "Seoul,KR"
-apikey = "6f4f73ebe64236c5d99a28bab9129341"
+if not apikey:
+    raise RuntimeError("WEATHER_API_KEY 환경변수가 필요합니다. .env.example 참고")
 
 # API 호출 URL
 api = f"http://api.openweathermap.org/data/2.5/weather?q={city}&appid={apikey}&lang={lang}&units=metric"

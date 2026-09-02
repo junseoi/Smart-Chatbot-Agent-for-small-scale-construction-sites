@@ -1,11 +1,13 @@
 # model_utils.py
+import config
 from weather_utils_edit import get_weather_summary
 from date_construction import get_today_construction
 
 
 import pandas as pd
 
-def get_model_input_features(user_id, file_path=r"C:\Users\준서\Desktop\Jun\3-2\종설\챗봇 서비스\구현\정리\공사현장기본정보.xlsx"):
+def get_model_input_features(user_id, file_path=None):
+    file_path = file_path or config.SITE_INFO_XLSX
     df = pd.read_excel(file_path,header=0)
     df.columns = df.columns.str.strip()
 

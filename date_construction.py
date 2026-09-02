@@ -5,7 +5,7 @@ from datetime import datetime
 
 def get_today_construction():
     # 엑셀 파일 불러오기
-    df = pd.read_excel(r"C:\Users\준서\Desktop\Jun\3-2\종설\챗봇 서비스\구현\정리\예정공정표 간단 ver.xlsx")
+    df = pd.read_excel(config.SCHEDULE_XLSX)
     df["구분"] = df["구분"].ffill()
     df = df.dropna(subset=["시작", "종료"])
 
